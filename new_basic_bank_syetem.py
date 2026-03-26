@@ -1,4 +1,4 @@
-classdef create_account():
+def create_account():
     print("\n Create Account ")
     name = str(input("Enter your name: "))
     pin = int(input("Choose a 4-digit pin: "))
